@@ -21,5 +21,3 @@ Check out the [contributing.md](https://github.com/dat-adi/eisen-tickets/blob/ma
 The wiki spans for a few more pages, to talk about how the project works.
 Feel free to browse through it.
 
----
-<p align="right"><i>dat-adi</i></p>
