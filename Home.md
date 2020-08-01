@@ -16,7 +16,7 @@ Each ticket is made up of,
 - **More Info**, adding more information about the task at hand.
 
 At present, the project is worked upon by only one person, and you can help out by contributing to the project.
-Check out the [contributing.md](https://github.com/dat-adi/eisen-tickets/blob/master/CONTRIBUTING.md) for more info on that.
+Check out the [CONTRIBUTING.md](https://github.com/dat-adi/eisen-tickets/blob/master/CONTRIBUTING.md) for more info on that.
 
 The wiki spans for a few more pages, to talk about how the project works.
 Feel free to browse through it.
