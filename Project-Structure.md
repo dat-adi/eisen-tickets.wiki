@@ -21,5 +21,34 @@ tickets.
 CLI is available for the addition of the tickets into the system.
 
 ## Main.py
+The main.py file was created as a sort of hub from where the users could run a
+multitude of operations through one interface, relying on the backend mechanisms
+present in the `modules` folder.
+
+Acting as a initializer, the main.py utilizes the method imported from `db_main`
+the `table_initialization`.
+
+## Table Initialization
+A selection screen providing options through the `option_screen` from 
+`db_option_screen`, prompting the user to select an option from either,
+
+- Adding a ticket
+- Displaying the tickets
+
+Depending on the user's choice, either `display_info_category` is used for
+displaying the tickets present in a certain category, or `selection`, and 
+`insertion_row`, for the creation and insertion of a ticket into the database 
+respectively.
 
 ## Displaying the tickets using a GUI
+The GUI for displaying the tickets can be used by running the python script 
+`display_tickets.py`, which opens up the GUI menu leading up to the displaying 
+of the tickets for each category seperately.
+
+This is acheived through utilising frames in tkinter, and by switching the 
+frames from one to another, and using a method called `ticket_display` in order 
+to set up all the labels in the new window created for displaying the ticket 
+properties.
+
+Each page is essentially just another frame and are all created from the same 
+template, and contain all the required buttons.
