@@ -40,6 +40,8 @@ displaying the tickets present in a certain category, or `selection`, and
 `insertion_row`, for the creation and insertion of a ticket into the database 
 respectively.
 
+![Project flow](https://github.com/dat-adi/eisen-tickets/blob/master/assets/eisen-tickets.svg)
+
 ## Displaying the tickets using a GUI
 The GUI for displaying the tickets can be used by running the python script 
 `display_tickets.py`, which opens up the GUI menu leading up to the displaying 
